@@ -3,28 +3,22 @@
 using namespace std;
 
 int main() {
-    string nama, sekolah;
-    char ulang;
-
+    string nama;
+    string sekolah;
+    string ulang;
     do {
-        cout << "Masukkan nama: ";
-        getline(cin, nama);
-
-        cout << "Masukkan sekolah: ";
-        getline(cin, sekolah);
-
-        cout << "\nNama kamu adalah: " << nama << endl;
-        cout << "Sekolah kamu adalah: " << sekolah << endl;
-
-        cout << "\nApakah ingin mengulang? (Y/T): ";
-        cin >> ulang;
-        cin.ignore(10000, '\n');
-
+        cout << "Masukkan nama : ";
+        cin >> nama;
+        cout << "Masukkan sekolah : ";
+        cin >> sekolah;
         cout << endl;
-
-    } while (ulang == 'y' || ulang == 'Y');
-
-    cout << "Terima kasih sudah menggunakan program ini.\n";
-
+        cout << "Namamu adalah " << nama << endl;
+        cout << "Sekolahmu adalah " << sekolah << endl;
+        cout << "Apakah anda mau mengulang, tekan y atau Y : ";
+        cin >> ulang;
+        cout << endl;
+    } while (ulang == "y" || ulang == "Y");
+    
+    system("pause");
     return 0;
 }
